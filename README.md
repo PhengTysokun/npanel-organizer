@@ -43,6 +43,20 @@ Then enable **N-Panel Organizer** in Preferences → Add-ons. You can also build
 blender --command extension build --source-dir . --output-filepath ../npanel_organizer.zip
 ```
 
+## Quick Start (60 seconds)
+
+1. **Install & enable** the extension (see above) and open the 3D Viewport sidebar with `N`.
+2. Open the **Organizer** tab and click **Scan** – every add-on N-Panel tab appears in the list.
+3. **Clean up the sidebar:**
+   - Click the hide icon on tabs you never use (e.g. keep only 3–4 tabs).
+   - Click the pin icon on the tabs you use most – they float to the top (or use ↑/↓ for the exact order).
+   - To rename or group tabs, select a row and type a **Merge/Rename** name. Several tabs with the same name are merged into one category.
+4. **Jump to any panel fast:** press `Alt+Shift+N` (or click **N-Tabs** in the 3D View header), type a few letters, and click the panel – it opens right under your cursor without opening the sidebar.
+5. **Save the layout:** type a name under **Workflow Profiles** and press **+**. Click a profile to switch layouts in one click, or link it to the current Workspace so it applies automatically when you switch workspaces.
+6. Made a mistake? **Restore** puts every tab back exactly as it was; your saved rules stay intact.
+
+> Tip: Hidden tabs are skipped by the Quick Launcher – use the wrench icon inside the launcher (Quick Curate) or the hide icon in the rules list to bring them back.
+
 ## Usage
 
 - **Organizer tab (3D Viewport → N-Panel)** – Quick Launcher button, `Scan` (detects newly loaded add-ons and re-applies saved rules), `Apply` (force re-apply), `Restore` (temporarily restore live tabs to default, rules are kept), Workflow Profiles, and the searchable tab rules list.
