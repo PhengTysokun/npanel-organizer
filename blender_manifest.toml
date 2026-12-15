@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+
+id = "npanel_organizer"
+version = "0.3.1"
+name = "N-Panel Organizer"
+tagline = "Group, rename, hide, and quickly launch 3D Viewport N-Panel tabs"
+maintainer = "PhengTysokun"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+tags = ["3D View", "User Interface"]
